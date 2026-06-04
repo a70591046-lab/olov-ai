@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olov AI — Kuchli AI Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+            <path d="M12 2c1 3.5-1.5 4.5-1.5 7 0 1.4 1.1 2.5 2.5 2.5S15.5 10.4 15.5 9c2 1.5 3.5 4 3.5 6.5A7 7 0 0 1 5 15.5C5 11 9 9 9 5c0-1.2 1-2.4 3-3Z" fill="url(#flame)"/>
+            <defs>
+              <linearGradient id="flame" x1="5" y1="2" x2="19" y2="22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffd166"/>
+                <stop offset="0.5" stop-color="#ff8c42"/>
+                <stop offset="1" stop-color="#ff4d4d"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Olov AI</span>
+          <span class="brand-sub">Kuchli AI Agent</span>
+        </div>
+      </div>
+      <button id="newChat" class="ghost-btn" title="Yangi suhbat">+ Yangi suhbat</button>
+    </header>
+
+    <main id="chat" class="chat">
+      <div class="welcome" id="welcome">
+        <div class="welcome-flame">🔥</div>
+        <h1>Salom! Men <span class="grad">Olov</span></h1>
+        <p>Men hech qachon taslim bo'lmaydigan AI agentman. Savol ber yoki topshiriq yoz — boshladik!</p>
+        <div class="chips">
+          <button class="chip">Menga reja tuzib ber</button>
+          <button class="chip">Python'da kod yoz</button>
+          <button class="chip">G'oya o'ylab top</button>
+          <button class="chip">Matnni tarjima qil</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="composer">
+      <div class="composer-inner">
+        <textarea id="input" rows="1" placeholder="Olov'ga yozing..." autocomplete="off"></textarea>
+        <button id="send" class="send-btn" title="Yuborish">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+            <path d="M4 12 20 4l-6 16-3-7-7-1Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="composer-hint">Olov xato qilishi mumkin — muhim ma'lumotlarni tekshiring.</div>
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
