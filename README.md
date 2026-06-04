@@ -46,3 +46,12 @@ uv pip install -e .
 LLM_PROVIDER=groq GROQ_API_KEY=your_key uv run uvicorn app.main:app --reload --port 8000
 # open http://localhost:8000
 ```
+
+## Deploy (permanent, free) — Render
+
+1. Push this repo to GitHub.
+2. On https://render.com → New → Blueprint, point it at the repo (it reads `render.yaml`).
+3. Set the `GROQ_API_KEY` environment variable in the Render dashboard (it's marked `sync: false`).
+4. Deploy. Render builds the `Dockerfile` and serves the app on its URL.
+
+Any Docker host works too: `docker build -t olov-ai . && docker run -p 8000:8000 -e GROQ_API_KEY=your_key olov-ai`.
